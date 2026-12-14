@@ -27,12 +27,12 @@
     "test:e2e": "npm run build && node e2e/run-e2e.mjs"
   },
   "devDependencies": {
-    "@playwright/test": "^1.64.0",
+    "@playwright/test": "^1.66.0",
     "esbuild": "^0.28.2"
   },
   "dependencies": {
     "jszip": "^3.10.2",
-    "mammoth": "^1.13.0",
+    "mammoth": "^1.13.1",
     "pg": "^8.23.1",
     "pptxgenjs": "^4.0.1"
   },
